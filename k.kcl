@@ -1,6 +1,6 @@
 package {
     name = "cache_stale"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0684 K 后台刷新缓存 (数据与存储 / 缓存策略)"
